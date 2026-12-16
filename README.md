@@ -1,7 +1,8 @@
-# prompt-to-scraper
+# Building a scraper with Claude Code and Bright Data
 
-Turn any public website into a custom, callable API from inside Claude Code, using the
-[Bright Data CLI](https://github.com/brightdata/cli) and its Scraper Studio workflow.
+Build a callable scraper for a public web page with Claude Code and the
+[Bright Data CLI](https://github.com/brightdata/cli). This walkthrough
+uses the Scraper Studio workflow.
 
 ## Why
 
@@ -23,7 +24,7 @@ This repo captures that workflow as a reproducible scaffold:
 3. A standalone Python client that triggers the published collector, polls for results, and
    writes the records to JSON — the same artifact the agent session produces at the end.
 
-## CODE MAP
+## Code map
 
 | File | Responsibility |
 |------|----------------|
@@ -36,17 +37,7 @@ This repo captures that workflow as a reproducible scaffold:
 
 ## Architecture
 
-```mermaid
-flowchart LR
-    U[You: one-line prompt] --> CC[Claude Code]
-    CC -->|scraper-builder skill| CLI[Bright Data CLI]
-    CLI -->|no pre-built extractor?| SS[Scraper Studio<br/>AI-generates collector]
-    SS --> API[(Published collector API)]
-    CC -->|verifies against sample URL| API
-    CC -->|writes| PY[scripts/run_collector.py]
-    PY -->|trigger + poll| API
-    API --> JSON[records.json]
-```
+![Building a scraper with Claude Code and Bright Data workflow from You: one-line prompt to records.json](docs/architecture.svg)
 
 ## Setup
 
