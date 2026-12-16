@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="795" height="807" viewBox="0 0 795 807" role="img" aria-labelledby="title description">
+  <title id="title">Building a scraper with Claude Code and Bright Data workflow from You: one-line prompt to records.json</title>
+  <desc id="description">You: one-line prompt → Claude Code. Claude Code → Bright Data CLI (scraper-builder skill). Bright Data CLI → Scraper Studio AI-generates collector (no pre-built extractor?). Scraper Studio AI-generates collector → Published collector API. Claude Code → Published collector API (verifies against sample URL). Claude Code → scripts/run_collector.py (writes). scripts/run_collector.py → Published collector API (trigger + poll). Published collector API → records.json.</desc>
+  <style>
+    svg{--bg:#f8fafc;--outline:#c8d7e6;--surface:#fff;--ink:#102947;--soft:#38516c;--border:#a4b9cf;--inverted:#fff;--slate:#526e8a;--cluster:#eef3f9;--tile:#fff}
+    .blue{color:#255cbd}.green{color:#007569}.violet{color:#6747b3}.amber{color:#aa4d11}.red{color:#af3947}.ink{color:var(--ink)}.gray{color:var(--slate)}
+    .page{fill:var(--bg);stroke:var(--outline);stroke-width:1.8}.panel{fill:var(--cluster);stroke:var(--border);stroke-width:1.5;stroke-dasharray:6 5}
+    .node{fill:var(--surface);stroke:currentColor;stroke-opacity:.62;stroke-width:1.8}
+    text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-size:18px;font-weight:600;fill:var(--ink)}
+    .sub{font-size:17px;font-weight:400;fill:var(--soft)}.head{font-size:17px;fill:var(--soft)}.badge{font-size:16px;fill:currentColor}
+    .edge,.glyph{stroke:currentColor;stroke-width:2.65;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .dash{stroke-dasharray:7 6}.edge-bg{stroke:var(--bg);stroke-width:6;fill:none}.arrow{fill:currentColor;stroke:currentColor;stroke-width:1;stroke-linejoin:round}
+    .well{fill:currentColor;fill-opacity:.10}.pill{fill:var(--tile);stroke:currentColor;stroke-opacity:.36;stroke-width:1.2}
+    .ink .node{fill:var(--ink);stroke:var(--ink)}.ink text{fill:var(--inverted)}.ink use{color:var(--inverted)}.ink .well{fill:var(--inverted);fill-opacity:.15}
+    @media(prefers-color-scheme:dark){
+      svg{--bg:#0e1928;--outline:#344862;--surface:#1a2b41;--ink:#e2efff;--soft:#c4d4e9;--border:#526b88;--inverted:#10213a;--slate:#a3bad2;--cluster:#132235;--tile:#14243a}
+      .blue{color:#94baff}.green{color:#64dfc6}.violet{color:#c4adff}.amber{color:#ffbc7f}.red{color:#ff9eac}
+    }
+  </style>
+  <defs>
+    <g id="i-chip" class="glyph"><rect x="9" y="9" width="30" height="30" rx="5"/><path d="M17 17h14v14H17ZM17 3v6m14-6v6m-14 30v6m14-6v6M3 17h6m-6 14h6m30-14h6m-6 14h6"/></g>
+    <g id="i-code" class="glyph"><path d="M14 12 3 24l11 12m20-24 11 12-11 12M29 6 19 42"/></g>
+    <g id="i-db" class="glyph"><ellipse cx="24" cy="10" rx="17" ry="6"/><path d="M7 10v28c0 8 34 8 34 0V10M7 24c0 8 34 8 34 0"/></g>
+    <g id="i-doc" class="glyph"><path d="M10 4h19l9 9v31H10zM28 4v11h10M16 22h15M16 29h15M16 36h9"/></g>
+    <g id="i-file" class="glyph"><path d="M4 10h16l5 6h19v25H4ZM4 22h40M12 31h13"/></g>
+    <g id="i-grid" class="glyph"><rect x="5" y="5" width="38" height="38" rx="5"/><path d="M5 17h38M5 30h38M18 5v38m13-38v38"/></g>
+    <g id="i-pen" class="glyph"><path d="M6 42l3-13L35 3l10 10-26 26-13 3ZM28 10l10 10M9 29l10 10M26 43h17"/></g>
+  </defs>
+  <rect x="1" y="1" width="793" height="805" rx="22" class="page"/>
+  <g transform="translate(26 26)">
+    <g class="gray"><path d="M312,68.29 C312,78.43 312,89.77 312,100.65" class="edge-bg"/><path d="M312,68.29 C312,78.43 312,89.77 312,100.65" class="edge"/><polygon class="arrow" points="315.6,100.31 312,110.61 308.39,100.31"/></g>
+    <g class="gray"><path d="M218.54,164.7 C172.44,174.05 123.8,187.85 110,205.99 99.96,219.19 98.97,236.66 101.43,252.96" class="edge-bg"/><path d="M218.54,164.7 C172.44,174.05 123.8,187.85 110,205.99 99.96,219.19 98.97,236.66 101.43,252.96" class="edge"/><polygon class="arrow" points="104.95,252.17 103.53,262.99 97.89,253.65"/></g>
+    <g class="red"><path d="M120.08,335.31 C122.64,363.06 126.34,403.03 129.27,434.84" class="edge-bg"/><path d="M120.08,335.31 C122.64,363.06 126.34,403.03 129.27,434.84" class="edge"/><polygon class="arrow" points="132.84,434.29 130.2,444.88 125.66,434.96"/></g>
+    <g class="gray"><path d="M190.81,525.33 C209.51,537.62 230.41,551.36 249.52,563.91" class="edge-bg"/><path d="M190.81,525.33 C209.51,537.62 230.41,551.36 249.52,563.91" class="edge"/><polygon class="arrow" points="251.23,560.72 257.85,569.39 247.27,566.75"/></g>
+    <g class="gray"><path d="M309.94,183.12 C306.97,234.93 302.04,338.28 304,425.98 305,470.67 307.4,521.59 309.31,557.67" class="edge-bg"/><path d="M309.94,183.12 C306.97,234.93 302.04,338.28 304,425.98 305,470.67 307.4,521.59 309.31,557.67" class="edge"/><polygon class="arrow" points="312.9,557.27 309.85,567.75 305.7,557.66"/></g>
+    <g class="gray"><path d="M352.16,183.25 C404.19,226.34 494.98,301.52 551.88,348.65" class="edge-bg"/><path d="M352.16,183.25 C404.19,226.34 494.98,301.52 551.88,348.65" class="edge"/><polygon class="arrow" points="554.12,345.83 559.76,355.17 549.52,351.38"/></g>
+    <g class="gray"><path d="M557.21,426.34 C506.26,463.47 423.86,523.49 368.83,563.58" class="edge-bg"/><path d="M557.21,426.34 C506.26,463.47 423.86,523.49 368.83,563.58" class="edge"/><polygon class="arrow" points="371.15,566.35 360.7,569.5 366.9,560.53"/></g>
+    <g class="gray"><path d="M312,640.28 C312,650.42 312,661.76 312,672.64" class="edge-bg"/><path d="M312,640.28 C312,650.42 312,661.76 312,672.64" class="edge"/><polygon class="arrow" points="315.6,672.3 312,682.6 308.39,672.3"/></g>
+    <g class="ink"><rect class="node" x="181" y="-0.01" width="262" height="68" rx="14"/><circle class="well" cx="212" cy="33.99" r="20"/><use xlink:href="#i-doc" transform="translate(198.8,20.79) scale(.55)"/><text x="333" y="39.99" class="main">You: one-line prompt</text></g>
+    <g class="violet"><rect class="node" x="219" y="114.99" width="186" height="68" rx="14"/><circle class="well" cx="250" cy="148.99" r="20"/><use xlink:href="#i-chip" transform="translate(236.8,135.79) scale(.55)"/><text x="333" y="154.99" class="main">Claude Code</text></g>
+    <g class="green"><rect class="node" x="13.5" y="266.99" width="207" height="68" rx="14"/><circle class="well" cx="44.5" cy="300.99" r="20"/><use xlink:href="#i-grid" transform="translate(31.3,287.79) scale(.55)"/><text x="138" y="306.99" class="main">Bright Data CLI</text></g>
+    <g class="green"><rect class="node" x="0" y="448.98" width="268" height="76" rx="14"/><circle class="well" cx="31" cy="486.98" r="20"/><use xlink:href="#i-pen" transform="translate(17.8,473.78) scale(.55)"/><text x="155" y="481.48" class="main">Scraper Studio</text><text x="155" y="504.48" class="sub">AI-generates collector</text></g>
+    <g class="green"><rect class="node" x="174" y="571.98" width="276" height="68" rx="14"/><circle class="well" cx="205" cy="605.98" r="20"/><use xlink:href="#i-db" transform="translate(191.8,592.78) scale(.55)"/><text x="333" y="611.98" class="main">Published collector API</text></g>
+    <g class="blue"><rect class="node" x="463.5" y="357.98" width="279" height="68" rx="14"/><circle class="well" cx="494.5" cy="391.98" r="20"/><use xlink:href="#i-code" transform="translate(481.3,378.78) scale(.55)"/><text x="624" y="397.98" class="main">scripts/run_collector.py</text></g>
+    <g class="ink"><rect class="node" x="221" y="686.98" width="182" height="68" rx="14"/><circle class="well" cx="252" cy="720.98" r="20"/><use xlink:href="#i-file" transform="translate(238.8,707.78) scale(.55)"/><text x="333" y="726.98" class="main">records.json</text></g>
+    <g class="gray"><rect class="pill" x="114" y="209.99" width="174" height="30" rx="10"/><text x="201" y="230.59" class="badge">scraper-builder skill</text></g>
+    <g class="red"><rect class="pill" x="132.02" y="366.48" width="115" height="51" rx="10"/><text x="189.52" y="387.08" class="badge">no pre-built</text><text x="189.52" y="408.08" class="badge">extractor?</text></g>
+    <g class="gray"><rect class="pill" x="308" y="366.48" width="138" height="51" rx="10"/><text x="377" y="387.08" class="badge">verifies against</text><text x="377" y="408.08" class="badge">sample URL</text></g>
+    <g class="gray"><rect class="pill" x="424.45" y="209.99" width="69" height="30" rx="10"/><text x="458.95" y="230.59" class="badge">writes</text></g>
+    <g class="gray"><rect class="pill" x="529.24" y="471.98" width="125" height="30" rx="10"/><text x="591.74" y="492.58" class="badge">trigger + poll</text></g>
+  </g>
+</svg>
